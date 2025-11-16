@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CampusHub - Your Secure Note Platform</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>CampusHub</h1>
+      <nav>
+        <button id="login-button" class="auth-button">Login with Google</button>
+        <button id="logout-button" class="auth-button" style="display: none">
+          Logout
+        </button>
+        <span id="user-display" class="user-info" style="display: none"></span>
+      </nav>
+    </header>
+
+    <main>
+      <section id="auth-prompt" class="card">
+        <h2>Welcome to CampusHub!</h2>
+        <p>
+          Please log in with your Google account to access your secure notes.
+        </p>
+        <button id="auth-prompt-login-button" class="auth-button primary">
+          Login with Google
+        </button>
+      </section>
+
+      <section id="notes-section" class="card" style="display: none">
+        <h2>Your Notes</h2>
+        <form id="note-form">
+          <input
+            type="text"
+            id="note-title"
+            placeholder="Note Title"
+            required
+          />
+          <textarea
+            id="note-content"
+            placeholder="Write your note here..."
+            rows="4"
+          ></textarea>
+          <button type="submit" class="primary">Add Note</button>
+        </form>
+
+        <div id="notes-list">
+          <!-- Notes will be loaded here by JavaScript -->
+          <p class="empty-state">
+            You don't have any notes yet. Add one above!
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 CampusHub. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="js/script.js"></script>
+  </body>
+</html>

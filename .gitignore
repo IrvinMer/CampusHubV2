@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+
+# Firebase Service Account Key
+serviceAccountKey.json
+
+# Environment variables (if added later)
+.env
+
+# Logs
+npm-debug.log
+yarn-debug.log
+yarn-error.log
